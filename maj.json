@@ -1,0 +1,11 @@
+{
+  "version": "1.3.0",
+  "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
+  "sha256": "04771a29cf59dd1509a98cb41468d9b130351fa45c1cc986016c29f3302946db",
+  "taille": 605100,
+  "complet": false,
+  "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
+  "notes": [
+    "Mise à jour automatique : PioTrade Ex propose lui-même les nouvelles versions."
+  ]
+}
