@@ -1,13 +1,14 @@
 {
-  "version": "1.5.1",
+  "version": "1.6.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "9851351da5f9f6cdb72c1781f31d2b4e97ffba1f45678df9b39f6d6d59fdbf89",
-  "taille": 621283,
+  "sha256": "cfe0e47c80eb8339e0824ef019120501a580913bbba2cbb070972baa6c35662e",
+  "taille": 635095,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Fenêtre en jeu (Ctrl+D) : elle s'affiche sur toute la hauteur de l'écran, juste à gauche de l'inventaire (ou à droite du coffre), pour ne plus cacher l'objet.",
-    "Elle reste ouverte quand tu bouges la souris : Échap, la croix ou un clic à côté pour la fermer.",
-    "Mise à jour automatique corrigée (elle pouvait rester bloquée sur une fenêtre noire)."
+    "Bouton « Estimation avancée » (Ctrl+D et Price check) : deux prix, pour vendre vite et en patientant, avec leur fiabilité. Environ 10 secondes.",
+    "Lecture des objets corrigée : certaines stats étaient oubliées, et les résistances des runes et de la corruption comptent.",
+    "Ton objet déjà en vente n'est plus compté parmi ses concurrents.",
+    "Meilleure protection contre le blocage de 10 minutes du site : PioTrade prévient avant de lancer une recherche."
   ]
 }
