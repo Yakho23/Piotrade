@@ -1,11 +1,12 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "b84ad197fcd656667c54744208103c20250622b8c38556ec4ce811a355857f73",
-  "taille": 1188135,
+  "sha256": "5eb716f2ea6a9d945e26a95275878c47bbdc10d078f9a17d3b552931270d5579",
+  "taille": 1194964,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
+    "Onglet Craft : un bouton « ? » explique les mots, les symboles, les verdicts et les orbes, avec un exemple à essayer.",
     "Objets à crafter mieux repérés, pour tous les builds : l'alerte s'appuie sur la rareté réelle des stats sur le marché (💎) et dit à quel style de jeu l'objet plaît.",
     "Elle repère aussi les objets fracturés, magiques, les bases blanches « Exceptional » et les objets gâchés par une seule stat.",
     "Onglet Craft : conseils pour ton build, pour tous les builds ou pour un style précis."
