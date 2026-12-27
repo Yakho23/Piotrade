@@ -1,14 +1,12 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "cfe0e47c80eb8339e0824ef019120501a580913bbba2cbb070972baa6c35662e",
-  "taille": 635095,
+  "sha256": "45eb67290f032f4a637d09ca04c477ddfe9c1e22823e31cf92666198aa8b0c6a",
+  "taille": 638570,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Bouton « Estimation avancée » (Ctrl+D et Price check) : deux prix, pour vendre vite et en patientant, avec leur fiabilité. Environ 10 secondes.",
-    "Lecture des objets corrigée : certaines stats étaient oubliées, et les résistances des runes et de la corruption comptent.",
-    "Ton objet déjà en vente n'est plus compté parmi ses concurrents.",
-    "Meilleure protection contre le blocage de 10 minutes du site : PioTrade prévient avant de lancer une recherche."
+    "« Affiner la recherche » dit pourquoi une stat n'est pas exigée : déjà comptée dans le DPS, la défense ou les résistances, venant de la base, ou peu recherchée.",
+    "Le DPS ou les défenses demandés sont affichés avec leur minimum."
   ]
 }
