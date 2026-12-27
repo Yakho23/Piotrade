@@ -1,14 +1,13 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "5eb716f2ea6a9d945e26a95275878c47bbdc10d078f9a17d3b552931270d5579",
-  "taille": 1194964,
+  "sha256": "cddab2a9fc61fb0994e2f0c6eddaa977a7c1ec607557807456e3a13475180090",
+  "taille": 1220021,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Onglet Craft : un bouton « ? » explique les mots, les symboles, les verdicts et les orbes, avec un exemple à essayer.",
-    "Objets à crafter mieux repérés, pour tous les builds : l'alerte s'appuie sur la rareté réelle des stats sur le marché (💎) et dit à quel style de jeu l'objet plaît.",
-    "Elle repère aussi les objets fracturés, magiques, les bases blanches « Exceptional » et les objets gâchés par une seule stat.",
-    "Onglet Craft : conseils pour ton build, pour tous les builds ou pour un style précis."
+    "Mon build : bouton « ＋ Ajouter » pour ajouter à la main des jewels, un anneau de plus, un charme… quand le guide importé ne les a pas.",
+    "Mon build et Recherche libre préviennent quand une recherche est impossible : stat qui ne peut pas être sur l'objet, stats incompatibles, trop de préfixes ou de suffixes.",
+    "Onglet Craft : un bouton « ? » explique tout, et les objets à crafter sont mieux repérés, pour tous les builds."
   ]
 }
