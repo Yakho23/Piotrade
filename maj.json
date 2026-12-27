@@ -1,13 +1,12 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "a7dd447044fad1135189225aa13f10e7d11bd348cd6693e0b15987060d93b3dd",
-  "taille": 619595,
+  "sha256": "0397cf3fa23adb226c217deb5528cf72f273a16c5d7c940e58cdfd973d647e40",
+  "taille": 620076,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Estimation (Ctrl+D et Price check) refaite : elle montre les annonces les moins chères à peu près aussi bonnes que ton objet, avec leurs stats.",
-    "« dès 5 Ex » = un acheteur trouve aussi bien pour 5 Ex. Les prix surestimés de l'ancienne méthode sont corrigés.",
-    "Une seule recherche par objet, et une petite pause automatique pour éviter le blocage de 10 minutes du site."
+    "Fenêtre en jeu (Ctrl+D) : elle s'affiche sur toute la hauteur de l'écran, juste à gauche de l'inventaire (ou à droite du coffre), pour ne plus cacher l'objet.",
+    "Elle reste ouverte quand tu bouges la souris : Échap, la croix ou un clic à côté pour la fermer."
   ]
 }
