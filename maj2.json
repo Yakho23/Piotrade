@@ -1,14 +1,14 @@
 {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "ba66647e91125fd7b7baa9380398ea9f3d93ad8a7d61793241347a26b3e48f2e",
-  "taille": 1220275,
+  "sha256": "00489226afa711bd05878d2995fa616189efbbf1505d2111af9e458fd68b97ac",
+  "taille": 1221917,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
+    "Craft : les objets avec une stat exceptionnelle ne sont plus déconseillés à tort, et la lecture détaillée (Ctrl+Alt+C) est corrigée.",
     "Mon build : bouton « ＋ Ajouter » pour ajouter à la main des jewels, un anneau de plus, un charme… quand le guide importé ne les a pas.",
     "Mon build et Recherche libre préviennent quand une recherche est impossible : stat qui ne peut pas être sur l'objet, stats incompatibles, trop de préfixes ou de suffixes.",
-    "Onglet Craft : un bouton « ? » explique tout, et les objets à crafter sont mieux repérés, pour tous les builds.",
-    "Icônes de la baguette, du bâton et des haches corrigées (carré vide sur certains Windows)."
+    "Onglet Craft : un bouton « ? » explique tout, et les objets à crafter sont mieux repérés, pour tous les builds."
   ]
 }
