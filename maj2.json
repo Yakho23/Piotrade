@@ -1,13 +1,13 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "0ae0360fa451fa2aaa4d58eec2a9abd4620b16a6fbb6870113b68e0170761946",
-  "taille": 1172374,
+  "sha256": "b84ad197fcd656667c54744208103c20250622b8c38556ec4ce811a355857f73",
+  "taille": 1188135,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Ctrl+D signale les objets à « gros potentiel de craft » : bonnes stats en tier 1 ou 2 et places libres.",
-    "Nouvel onglet Craft : tiers, places libres, pistes expliquées avec leur coût et leur risque, adaptées à ton build.",
-    "« Craft ou achat ? » compare le craft au prix d'un objet déjà terminé."
+    "Objets à crafter mieux repérés, pour tous les builds : l'alerte s'appuie sur la rareté réelle des stats sur le marché (💎) et dit à quel style de jeu l'objet plaît.",
+    "Elle repère aussi les objets fracturés, magiques, les bases blanches « Exceptional » et les objets gâchés par une seule stat.",
+    "Onglet Craft : conseils pour ton build, pour tous les builds ou pour un style précis."
   ]
 }
