@@ -1,12 +1,13 @@
 {
-  "version": "1.6.1",
+  "version": "1.8.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "45eb67290f032f4a637d09ca04c477ddfe9c1e22823e31cf92666198aa8b0c6a",
-  "taille": 638570,
+  "sha256": "0ae0360fa451fa2aaa4d58eec2a9abd4620b16a6fbb6870113b68e0170761946",
+  "taille": 1172374,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "« Affiner la recherche » dit pourquoi une stat n'est pas exigée : déjà comptée dans le DPS, la défense ou les résistances, venant de la base, ou peu recherchée.",
-    "Le DPS ou les défenses demandés sont affichés avec leur minimum."
+    "Ctrl+D signale les objets à « gros potentiel de craft » : bonnes stats en tier 1 ou 2 et places libres.",
+    "Nouvel onglet Craft : tiers, places libres, pistes expliquées avec leur coût et leur risque, adaptées à ton build.",
+    "« Craft ou achat ? » compare le craft au prix d'un objet déjà terminé."
   ]
 }
