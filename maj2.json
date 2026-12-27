@@ -1,13 +1,14 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "cddab2a9fc61fb0994e2f0c6eddaa977a7c1ec607557807456e3a13475180090",
-  "taille": 1220021,
+  "sha256": "ba66647e91125fd7b7baa9380398ea9f3d93ad8a7d61793241347a26b3e48f2e",
+  "taille": 1220275,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
     "Mon build : bouton « ＋ Ajouter » pour ajouter à la main des jewels, un anneau de plus, un charme… quand le guide importé ne les a pas.",
     "Mon build et Recherche libre préviennent quand une recherche est impossible : stat qui ne peut pas être sur l'objet, stats incompatibles, trop de préfixes ou de suffixes.",
-    "Onglet Craft : un bouton « ? » explique tout, et les objets à crafter sont mieux repérés, pour tous les builds."
+    "Onglet Craft : un bouton « ? » explique tout, et les objets à crafter sont mieux repérés, pour tous les builds.",
+    "Icônes de la baguette, du bâton et des haches corrigées (carré vide sur certains Windows)."
   ]
 }
