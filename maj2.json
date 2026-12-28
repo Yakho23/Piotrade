@@ -1,14 +1,14 @@
 {
-  "version": "1.9.5",
+  "version": "1.9.6",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "589462df1f28df55b9ddb7a91d1871ae718a1359e3398683e6fefa63a0bd54d9",
-  "taille": 1222288,
+  "sha256": "6254d3d990b0c81915d5c2c090d62994168ed45cbb205cffbbab8b699c54d1b3",
+  "taille": 1223063,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
+    "Craft : les places libres des jewels et des carquois sont maintenant bien comptées (une phrase du jeu était prise pour une stat).",
     "Onglet Craft : la description et l'aide expliquent à quoi sert Ctrl+Alt+C.",
     "Craft : les objets avec une stat exceptionnelle ne sont plus déconseillés à tort, et la lecture détaillée (Ctrl+Alt+C) est corrigée.",
-    "Mon build : bouton « ＋ Ajouter » pour ajouter à la main des jewels, un anneau de plus, un charme… quand le guide importé ne les a pas.",
-    "Mon build et Recherche libre préviennent quand une recherche est impossible : stat qui ne peut pas être sur l'objet, stats incompatibles, trop de préfixes ou de suffixes."
+    "Mon build : bouton « ＋ Ajouter » pour ajouter à la main des jewels, un anneau de plus, un charme… quand le guide importé ne les a pas."
   ]
 }
