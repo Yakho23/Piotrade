@@ -1,12 +1,12 @@
 {
-  "version": "1.11.3",
+  "version": "1.12.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "b6e0ad322b4d71b264f27054a37e8e5a9204bdfb277767c1ca778bdd037af24a",
-  "taille": 1522870,
+  "sha256": "b458bac419011cb9a0262de54b042e7b508f697ee02bee382d07a846ed90321d",
+  "taille": 1548158,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Devises : les icônes manquantes sont là.",
-    "Devises (1.11.2) : vrais noms partout, toutes les orbes Greater et Perfect dans « Principales », prix des runes, omens et essences corrigés dans Price check et Craft."
+    "Personnage : « Chercher mieux » est refait. Budget max, stats à ne pas perdre, et seulement des objets meilleurs que le tien, avec ce que tu gagnes et ce que tu perds.",
+    "Devises : clique sur un titre de colonne pour classer la liste, une 2e fois pour inverser."
   ]
 }
