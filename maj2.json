@@ -1,14 +1,13 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "cf88bfdd2b2a3de9a8b374be12bb6d7d9b885296adcd2710b5f923dcbec0f685",
-  "taille": 1357865,
+  "sha256": "e8937a0c5f8660ffc1aeb53fc4f1ca2c7a4c243a483d227ba8cfd173be741398",
+  "taille": 1498922,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Mon build : stats rangées par implicites, préfixes et suffixes, avec le meilleur tier de chacune ; un clic remplit le minimum.",
-    "Base de l'objet : liste des bases du jeu avec défense, niveau et implicites, modifiable dans « Modifier le build ».",
-    "Devises : un convertisseur Divine / Chaos / Exalted.",
-    "Craft : les places libres des jewels et des carquois sont bien comptées."
+    "Import Maxroll corrigé : charmes, flacons, bons objets uniques (Mageblood…) et toutes les stats, dont les projectiles en plus sur les arcs.",
+    "Mon build : bouton « Actualiser depuis Maxroll ». Clique dessus pour corriger un build déjà importé ; ce que tu as modifié est gardé.",
+    "Les planners Maxroll à un seul profil s'importent aussi."
   ]
 }
