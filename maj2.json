@@ -1,12 +1,12 @@
 {
-  "version": "1.13.2",
+  "version": "1.14.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "3ed99bb3826c86e236382d4662b246393eb49151d3bc5c9eb8255ba7f343c718",
-  "taille": 1577559,
+  "sha256": "b0c14aed4bd242af9583640d4a5c01445e0b3f4a8ca3e0852fd0d2504b82bd53",
+  "taille": 1581221,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "« Chercher mieux » : clique sur une stat d'un résultat pour classer les objets selon cette stat, une 2e fois pour inverser.",
-    "Mon build, « Meilleurs choix pour ce budget » marche à nouveau (1.13.1)."
+    "Estimation des armures et des armes corrigée : défenses et DPS comparés à 20 % de qualité, comme sur le site. Les objets sans qualité étaient sous-estimés.",
+    "Les objets gonflés par leurs runes et les prix très bas isolés ne faussent plus le prix."
   ]
 }
