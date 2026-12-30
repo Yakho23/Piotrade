@@ -1,12 +1,12 @@
 {
-  "version": "1.12.2",
+  "version": "1.13.0",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "191071e9edfb97783ce84df2ec3a5070c2297a231a06f48fe6a1ddc900cf3ee0",
-  "taille": 1562846,
+  "sha256": "e690504172d3d85988a64e96764348744ae1282d171298cc273a64b5154a07a7",
+  "taille": 1572973,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Les boutons « Acheter sur le site » et « Voir sur le site » d'un objet marchent à nouveau (erreur « Query is too complex »).",
-    "Historique de toutes les mises à jour, dans les réglages (roue dentée)."
+    "Personnage, « Chercher mieux » : toutes les stats de ton objet sont listées. Pour chacune, choisis « Peu importe », « À peu près autant », « Au moins autant » ou « Mieux », ou tape le minimum.",
+    "Les boutons « Acheter sur le site » et « Voir sur le site » marchent à nouveau (1.12.2)."
   ]
 }
