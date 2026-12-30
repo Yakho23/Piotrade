@@ -1,13 +1,13 @@
 {
-  "version": "1.11.0",
+  "version": "1.11.1",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "e8937a0c5f8660ffc1aeb53fc4f1ca2c7a4c243a483d227ba8cfd173be741398",
-  "taille": 1498922,
+  "sha256": "e6a9a03347d3862274c446d37e2bcf48e627064866a76c1c7163829f25388b98",
+  "taille": 1520648,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Import Maxroll corrigé : charmes, flacons, bons objets uniques (Mageblood…) et toutes les stats, dont les projectiles en plus sur les arcs.",
-    "Mon build : bouton « Actualiser depuis Maxroll ». Clique dessus pour corriger un build déjà importé ; ce que tu as modifié est gardé.",
-    "Les planners Maxroll à un seul profil s'importent aussi."
+    "Import Mobalytics : charmes, flacons, jewels et 3e anneau sont repris quand le guide les remplit.",
+    "Pour un build Maxroll ou Mobalytics déjà importé, clique sur « Actualiser depuis… » dans Mon build : ce que tu as modifié est gardé.",
+    "Import Maxroll corrigé (1.11.0) : charmes, flacons, bons objets uniques et toutes les stats."
   ]
 }
