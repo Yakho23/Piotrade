@@ -1,12 +1,13 @@
 {
-  "version": "1.12.0",
+  "version": "1.12.1",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "b458bac419011cb9a0262de54b042e7b508f697ee02bee382d07a846ed90321d",
-  "taille": 1548158,
+  "sha256": "e8d92d0f5f13b31e19992f88f6d232bc4352ef32501aa2ee5eeb73ffaf3a1be0",
+  "taille": 1560985,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Personnage : « Chercher mieux » est refait. Budget max, stats à ne pas perdre, et seulement des objets meilleurs que le tien, avec ce que tu gagnes et ce que tu perds.",
-    "Devises : clique sur un titre de colonne pour classer la liste, une 2e fois pour inverser."
+    "Historique de toutes les mises à jour, dans les réglages (roue dentée).",
+    "Personnage (1.12.0) : « Chercher mieux » est refait, avec un budget max et seulement des objets meilleurs que le tien.",
+    "Devises (1.12.0) : clique sur un titre de colonne pour classer la liste."
   ]
 }
