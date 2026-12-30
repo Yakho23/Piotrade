@@ -1,12 +1,11 @@
 {
-  "version": "1.13.0",
+  "version": "1.13.1",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "e690504172d3d85988a64e96764348744ae1282d171298cc273a64b5154a07a7",
-  "taille": 1572973,
+  "sha256": "68a7bd080e9dc7977ad768a4345511867ba1afab3c6a7174f3b1110e68310770",
+  "taille": 1574334,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Personnage, « Chercher mieux » : toutes les stats de ton objet sont listées. Pour chacune, choisis « Peu importe », « À peu près autant », « Au moins autant » ou « Mieux », ou tape le minimum.",
-    "Les boutons « Acheter sur le site » et « Voir sur le site » marchent à nouveau (1.12.2)."
+    "Mon build, « Meilleurs choix pour ce budget » : le bouton marche à nouveau. Le site refusait la recherche (« too complex ») même avec 2 ou 3 stats cochées."
   ]
 }
