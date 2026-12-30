@@ -1,13 +1,12 @@
 {
-  "version": "1.11.2",
+  "version": "1.11.3",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "f80e9e54fb0121043e1c87d2e1e46df4fed29aae3b0ea84e4e7ae93b8c67f06a",
-  "taille": 1521582,
+  "sha256": "b6e0ad322b4d71b264f27054a37e8e5a9204bdfb277767c1ca778bdd037af24a",
+  "taille": 1522870,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Devises : vrais noms et icônes partout ; « Principales » contient toutes les orbes Greater et Perfect.",
-    "Price check et Craft : les prix des runes, omens, essences et orbes viennent bien de poe.ninja.",
-    "Import Mobalytics (1.11.1) : charmes, flacons, jewels et 3e anneau sont repris. Clique sur « Actualiser depuis… » dans Mon build."
+    "Devises : les icônes manquantes sont là.",
+    "Devises (1.11.2) : vrais noms partout, toutes les orbes Greater et Perfect dans « Principales », prix des runes, omens et essences corrigés dans Price check et Craft."
   ]
 }
