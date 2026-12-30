@@ -1,13 +1,13 @@
 {
-  "version": "1.11.1",
+  "version": "1.11.2",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "e6a9a03347d3862274c446d37e2bcf48e627064866a76c1c7163829f25388b98",
-  "taille": 1520648,
+  "sha256": "f80e9e54fb0121043e1c87d2e1e46df4fed29aae3b0ea84e4e7ae93b8c67f06a",
+  "taille": 1521582,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Import Mobalytics : charmes, flacons, jewels et 3e anneau sont repris quand le guide les remplit.",
-    "Pour un build Maxroll ou Mobalytics déjà importé, clique sur « Actualiser depuis… » dans Mon build : ce que tu as modifié est gardé.",
-    "Import Maxroll corrigé (1.11.0) : charmes, flacons, bons objets uniques et toutes les stats."
+    "Devises : vrais noms et icônes partout ; « Principales » contient toutes les orbes Greater et Perfect.",
+    "Price check et Craft : les prix des runes, omens, essences et orbes viennent bien de poe.ninja.",
+    "Import Mobalytics (1.11.1) : charmes, flacons, jewels et 3e anneau sont repris. Clique sur « Actualiser depuis… » dans Mon build."
   ]
 }
