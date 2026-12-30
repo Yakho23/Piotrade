@@ -1,13 +1,12 @@
 {
-  "version": "1.12.1",
+  "version": "1.12.2",
   "asar": "https://raw.githubusercontent.com/Yakho23/Piotrade/main/ex/app.asar",
-  "sha256": "e8d92d0f5f13b31e19992f88f6d232bc4352ef32501aa2ee5eeb73ffaf3a1be0",
-  "taille": 1560985,
+  "sha256": "191071e9edfb97783ce84df2ec3a5070c2297a231a06f48fe6a1ddc900cf3ee0",
+  "taille": 1562846,
   "complet": false,
   "zip": "https://github.com/Yakho23/Piotrade/releases/latest",
   "notes": [
-    "Historique de toutes les mises à jour, dans les réglages (roue dentée).",
-    "Personnage (1.12.0) : « Chercher mieux » est refait, avec un budget max et seulement des objets meilleurs que le tien.",
-    "Devises (1.12.0) : clique sur un titre de colonne pour classer la liste."
+    "Les boutons « Acheter sur le site » et « Voir sur le site » d'un objet marchent à nouveau (erreur « Query is too complex »).",
+    "Historique de toutes les mises à jour, dans les réglages (roue dentée)."
   ]
 }
